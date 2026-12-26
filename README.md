@@ -1,6 +1,6 @@
 # PulsePoint — Intelligent Emergency Response & Resource Allocation System
 
-PulsePoint is a fictional classroom DSA project. It combines an emergency operations dashboard with a MongoDB-backed patient portal. It is a software demonstration only; do not enter real patient information or use it for healthcare or dispatch decisions.
+PulsePoint is a fictional classroom DSA project: a centralized emergency response platform that maps operational activities to suitable data structures. It combines an emergency operations dashboard with a MongoDB-backed patient portal. It is a software demonstration only; do not enter real patient information or use it for healthcare or dispatch decisions.
 
 ## Run the dashboard in VS Code
 

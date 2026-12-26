@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>PulsePoint | Emergency Operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="welcome-screen" id="welcomeScreen" aria-labelledby="welcomeTitle">
+    <header class="welcome-top">
+      <a class="brand" href="#welcome" aria-label="PulsePoint home"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M17.7 3.5 6.2 17h8.1l-1 11.5L25.8 14h-8.2l.1-10.5Z" fill="currentColor"/></svg></span><span><b>pulsepoint</b><small>EMERGENCY OPS</small></span></a>
+      <span class="welcome-demo-tag"><i></i> CLASSROOM DEMO · FICTIONAL DATA</span>
+    </header>
+    <main class="welcome-main">
+      <div class="welcome-copy">
+        <div class="welcome-eyebrow"><span></span>INTELLIGENT EMERGENCY RESPONSE SYSTEM</div>
+        <h1 id="welcomeTitle">A clearer view<br>when every moment<br><em>matters.</em></h1>
+        <p>Coordinate patient arrivals, triage priorities, ambulance routes, and hospital resources from one simple dashboard.</p>
+        <div class="welcome-role-actions">
+          <button class="button button-primary welcome-cta" id="enterDashboard">Admin dashboard <span>→</span></button>
+          <button class="button welcome-role-button" data-open-role="patient">Patient portal <span>→</span></button>
+          <button class="button welcome-role-button" data-open-role="doctor">Doctor dashboard <span>→</span></button>
+        </div>
+        <div class="welcome-note">Admin and Doctor views are classroom demos · Patient portal has login and registration</div>
+      </div>
+      <div class="welcome-preview" aria-label="Illustration of the emergency response workflow">
+        <div class="preview-card-top"><div><span class="preview-kicker">RESPONSE WORKSPACE</span><b>Today at a glance</b></div><span class="preview-live"><i></i> DEMO</span></div>
+        <div class="preview-flow"><div class="preview-flow-line"></div><div class="preview-stage"><span>01</span><b>Patient arrival</b><small>Queue · FIFO</small></div><div class="preview-stage"><span>02</span><b>Emergency triage</b><small>Priority heap</small></div><div class="preview-stage"><span>03</span><b>Emergency ward</b><small>Critical care demo</small></div></div>
+        <div class="preview-route"><div class="preview-route-icon">⌖</div><div><b>Resources in one place</b><small>Patients · Ambulances · Hospital beds</small></div><span>↗</span></div>
+        <div class="preview-footer"><span>BUILT FOR A DSA DEMONSTRATION</span><span>● SAFE DEMO</span></div>
+      </div>
+    </main>
+    <footer class="welcome-footer"><span>PulsePoint <b>·</b> Student project prototype</span><span>Not for real medical or dispatch decisions</span></footer>
+  </section>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="PulsePoint dashboard"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M17.7 3.5 6.2 17h8.1l-1 11.5L25.8 14h-8.2l.1-10.5Z" fill="currentColor"/></svg></span><span><b>pulsepoint</b><small>EMERGENCY OPS</small></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item" data-page="patientPortal" data-roles="patient"><span class="nav-icon">⌂</span>My patient portal</button>
+        <button class="nav-item" data-page="patientAppointments" data-roles="patient"><span class="nav-icon">▦</span>Appointments</button>
+        <button class="nav-item" data-page="patientHistory" data-roles="patient"><span class="nav-icon">▤</span>My medical history</button>
+        <button class="nav-item" data-page="doctorPortal" data-roles="doctor"><span class="nav-icon">⌂</span>Doctor dashboard</button>
+        <button class="nav-item" data-page="doctorQueue" data-roles="doctor"><span class="nav-icon">☷</span>OP patient queue</button>
+        <button class="nav-item" data-page="doctorSchedule" data-roles="doctor"><span class="nav-icon">◷</span>Schedule & availability</button>
+        <button class="nav-item active" data-page="dashboard" data-roles="admin"><span class="nav-icon">▦</span>Overview</button>
+        <button class="nav-item" data-page="patients" data-roles="admin"><span class="nav-icon">♧</span>Patient queue <span class="nav-count" id="navQueueCount">0</span></button>
+        <button class="nav-item" data-page="emergency" data-roles="admin"><span class="nav-icon">✳</span>Emergency triage <span class="nav-dot"></span></button>
+        <button class="nav-item" data-page="emergencyWard" data-roles="admin"><span class="nav-icon">✚</span>Emergency ward <span class="nav-count" id="wardCount">0</span></button>
+        <button class="nav-item" data-page="ambulances" data-roles="admin"><span class="nav-icon">▱</span>Ambulances</button>
+        <button class="nav-item" data-page="hospitals" data-roles="admin"><span class="nav-icon">⌂</span>Hospitals & beds</button>
+        <button class="nav-item" data-page="records" data-roles="admin"><span class="nav-icon">▤</span>Patient records</button>
+        <button class="nav-item" data-page="doctors" data-roles="admin"><span class="nav-icon">♙</span>Doctors & OP status</button>
+        <button class="nav-item" data-page="appointments" data-roles="admin"><span class="nav-icon">▣</span>Appointments</button>
+        <button class="nav-item" data-page="dsa" data-roles="admin"><span class="nav-icon">⌘</span>DSA visualization</button>
+      </nav>
+      <div class="nav-label nav-label-lower" data-roles="admin">SYSTEM</div>
+      <nav class="nav-list" data-roles="admin"><button class="nav-item" data-page="activity" data-roles="admin"><span class="nav-icon">↶</span>Activity & undo</button></nav>
+      <div class="sidebar-bottom"><div class="system-card"><span class="status-live"></span><div><b>Demo environment</b><small>All systems operational</small></div><span class="more">···</span></div><div class="profile"><div class="avatar" id="profileAvatar">AK</div><div><b id="profileName">Admin Kiran</b><small id="profileTitle">Hospital administrator</small></div><span class="profile-more">⌄</span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">☰</button><div class="breadcrumb"><span>Emergency operations</span><b>/</b><strong id="crumbPage">Overview</strong></div><div class="top-actions"><select class="role-switcher" id="roleSwitcher" aria-label="Switch demo dashboard"><option value="admin">Admin view</option><option value="patient">Patient view</option><option value="doctor">Doctor view</option></select><div class="live-pill"><i></i> LIVE DEMO</div><button class="icon-button" id="staffSignOut" title="Sign out demo staff" hidden>↪</button><button class="icon-button" id="helpButton" title="About this demo">?</button><div class="top-avatar" id="topAvatar">AK</div></div></header>
+      <div class="page-wrap">
+        <section class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span id="headerDate">NOVEMBER 28, 2026</span> <span class="eyebrow-live">● LIVE</span></div><h1 id="pageTitle">Emergency overview</h1><p id="pageSubtitle">A real-time view of patient flow, response teams, and hospital capacity.</p></div><div class="heading-actions"><button class="button button-quiet" id="undoTopButton" data-roles="admin">↶ <span>Undo last action</span></button><button class="button button-primary" id="registerTopButton" data-action="open-register" data-roles="admin">＋ Register patient</button></div></section>
+        <div id="pageContent"></div>
+        <footer class="footer-note"><span>PulsePoint <b>·</b> DSA demonstration prototype</span><span>Fictional sample data · Simulated operations</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-region" id="toasts" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><span class="modal-kicker">PATIENT INTAKE</span><h2 id="modalTitle">Register a patient</h2></div><button class="close-button" id="modalClose" aria-label="Close">×</button></div><form id="patientForm"><div class="form-grid"><label class="field field-wide">Patient full name<input required name="name" placeholder="e.g. Asha Menon" maxlength="70"></label><label class="field">Age<input required name="age" type="number" min="0" max="120" placeholder="Age"></label><label class="field">Contact number<input name="contact" type="tel" placeholder="Optional"></label><label class="field field-wide">Emergency description<input required name="description" placeholder="Brief reason for visit" maxlength="120"></label><label class="field" id="triageField">Triage category<select name="severity"><option value="Critical">Critical</option><option value="Moderate" selected>Moderate</option><option value="Low">Low</option></select></label><label class="field">Arrival area<select name="location"><option>Central Junction</option><option>North Gate</option><option>Riverside</option><option>Market Square</option></select></label></div><p class="form-hint">Triage categories are for demonstration only and must be set by authorized staff.</p><div class="modal-actions"><button type="button" class="button button-quiet" id="modalCancel">Cancel</button><button class="button button-primary" type="submit">Add to patient queue <span>→</span></button></div></form></section></div>
+  <div class="modal-backdrop" id="recordModalBackdrop" hidden><section class="modal record-modal" role="dialog" aria-modal="true" aria-labelledby="recordTitle"><div class="modal-head"><div><span class="modal-kicker">PATIENT PROFILE</span><h2 id="recordTitle">Patient record</h2></div><button class="close-button" id="recordClose" aria-label="Close">×</button></div><div id="recordDetails"></div></section></div>
+  <script src="app.js"></script>
+  <script src="dashboard-sync.js"></script>
+</body>
+</html>

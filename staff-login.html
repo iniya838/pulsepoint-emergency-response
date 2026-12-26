@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PulsePoint · Staff demo sign in</title>
+  <link rel="stylesheet" href="patient-portal.css">
+  <style>
+    body{min-height:100vh;display:grid;place-items:center;padding:24px;background:#f3f6f8;color:#1a2c3b;font-family:Inter,system-ui,sans-serif}.staff-card{width:min(100%,460px);background:white;border:1px solid #dfe7ec;border-radius:22px;padding:34px;box-shadow:0 18px 50px #17354d12}.brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}.mark{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:#118f91;color:white;font-size:27px}.brand strong{font-size:22px}.brand small{display:block;color:#8293a1;letter-spacing:2px;font-weight:700}.staff-card h1{font-size:30px;margin:0 0 8px}.staff-card p{color:#738596;line-height:1.55}.staff-card label{display:block;font-weight:700;margin:18px 0 7px}.staff-card select,.staff-card input{box-sizing:border-box;width:100%;height:48px;padding:0 13px;border:1px solid #dce5ea;border-radius:10px;font:inherit;background:#fff}.staff-card button{width:100%;height:49px;margin-top:22px;border:0;border-radius:11px;color:white;background:#118f91;font:inherit;font-weight:750;cursor:pointer}.error{min-height:22px;color:#bd4545}.note{font-size:13px;padding:12px;border-radius:10px;background:#f4f8f8}
+  </style>
+</head>
+<body>
+  <main class="staff-card"><div class="brand"><span class="mark">ϟ</span><div><strong>pulsepoint</strong><small>EMERGENCY OPS</small></div></div>
+    <h1>Staff demo sign in</h1><p>Sign in to open the classroom Admin or Doctor dashboard.</p>
+    <form id="staffLoginForm"><label for="staffRole">Dashboard</label><select id="staffRole" name="role"><option value="admin">Admin dashboard</option><option value="doctor">Doctor dashboard</option></select><label for="staffPassword">Demo staff password</label><input id="staffPassword" name="password" type="password" required autocomplete="current-password"><button type="submit">Continue to dashboard</button><p class="error" id="loginError" role="alert"></p></form>
+    <p class="note">Fictional classroom demo only. Use the demo staff password provided in the project README.</p><a href="/">← Back to welcome</a>
+  </main><script src="staff-login.js"></script>
+</body></html>

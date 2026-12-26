@@ -2,6 +2,13 @@
 
 PulsePoint is a fictional classroom DSA project: a centralized emergency response platform that maps operational activities to suitable data structures. It combines an emergency operations dashboard with a MongoDB-backed patient portal. It is a software demonstration only; do not enter real patient information or use it for healthcare or dispatch decisions.
 
+## Project folders
+
+- `frontend/` — dashboard, patient portal, staff sign-in, styles, and browser scripts
+- `backend/` — Node.js server, MongoDB API and models, seed script, tests, and C DSA program
+- `docs/` — project design and implementation notes
+- `package.json` and `.env.example` — root setup files
+
 ## Run the dashboard in VS Code
 
 ### 1. Start MongoDB
@@ -25,7 +32,7 @@ npm install
 npm run dev
 ```
 
-Open the address printed in the terminal, normally [http://localhost:3000](http://localhost:3000). The server connects to MongoDB, creates the fictional sample data if needed, and serves both dashboards and the API. Do not open `index.html` directly or use Live Server; the MongoDB API must be running.
+Open the address printed in the terminal, normally [http://localhost:3000](http://localhost:3000). The server connects to MongoDB, creates the fictional sample data if needed, and serves both dashboards and the API. Do not open `frontend/index.html` directly or use Live Server; the MongoDB API must be running.
 
 On this laptop, the installed MongoDB shell includes its official Node driver, so `npm run dev` can use that local driver if npm cannot reach the package registry. On another computer, `npm install` installs the declared driver normally.
 
@@ -83,12 +90,12 @@ The tests cover account validation and ownership, doctor filtering, appointment 
 
 ## C version
 
-`c/emergency_dsa.c` is a standalone terminal version of the core DSA demonstration:
+`backend/c/emergency_dsa.c` is a standalone terminal version of the core DSA demonstration:
 
 ```sh
-cd c
+cd backend/c
 gcc -std=c11 -Wall -Wextra -pedantic emergency_dsa.c -o emergency_dsa
 ./emergency_dsa
 ```
 
-In VS Code, show the web dashboard for the graphical demonstration and the C file/terminal for the DSA implementation.
+In VS Code, open `frontend/` to show the graphical dashboard and `backend/c/emergency_dsa.c` with a terminal for the C DSA implementation.

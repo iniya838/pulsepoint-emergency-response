@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "description": "Fictional classroom DSA dashboard with a MongoDB patient portal",
-  "main": "server.js",
+  "main": "backend/server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
-    "seed": "node scripts/seed.js",
-    "test": "node --test tests/*.test.cjs",
-    "test:e2e": "node --test tests/e2e/*.test.cjs"
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "seed": "node backend/scripts/seed.js",
+    "test": "node --test backend/tests/*.test.cjs",
+    "test:e2e": "node --test backend/tests/e2e/*.test.cjs"
   },
   "dependencies": {
     "mongodb": "^7.7.0"

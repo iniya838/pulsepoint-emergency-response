@@ -58,7 +58,7 @@ function loadApp(savedState = null) {
     setTimeout() { return 0; }
   };
   vm.createContext(context);
-  const source = fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8');
+  const source = fs.readFileSync(path.join(__dirname, '..', '..', 'frontend', 'app.js'), 'utf8');
   vm.runInContext(source, context, { filename: 'app.js' });
   return { context, getStoredOutput(){return storedOutput;}, dispatch(type, event) { for (const listener of listeners.get(type) || []) listener(event); } };
 }

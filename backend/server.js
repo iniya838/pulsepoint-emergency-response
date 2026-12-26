@@ -5,7 +5,7 @@ const { createApp } = require('./server/app');
 const { seedDatabase } = require('./server/seed');
 
 function loadEnvironment() {
-  const envPath = path.join(__dirname, '.env');
+  const envPath = path.resolve(__dirname, '..', '.env');
   if (!fs.existsSync(envPath)) return;
   for (const line of fs.readFileSync(envPath, 'utf8').split(/\r?\n/)) {
     const match = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);

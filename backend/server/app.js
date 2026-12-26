@@ -4,7 +4,7 @@ const http = require('node:http');
 const { handleApi } = require('./api');
 
 const PUBLIC_FILES = new Set(['index.html', 'style.css', 'app.js', 'api-client.js', 'patient-portal.js', 'patient-portal.css', 'patient-portal.html', 'dashboard-sync.js', 'staff-login.html', 'staff-login.js']);
-const PUBLIC_DIR = path.resolve(__dirname, '..');
+const PUBLIC_DIR = path.resolve(__dirname, '..', '..', 'frontend');
 
 function createApp({ databaseReady = require('./db').isDatabaseConnected } = {}) {
   const handler = async (request, response) => {

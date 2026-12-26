@@ -1,5 +1,5 @@
 const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');
-const root=path.join(__dirname,'..');
+const root=path.resolve(__dirname,'../..','frontend');
 
 test('welcome patient action opens the MongoDB-backed portal and the portal offers login and registration',()=>{
   const html=fs.readFileSync(path.join(root,'index.html'),'utf8');const portal=fs.readFileSync(path.join(root,'patient-portal.html'),'utf8');const script=fs.readFileSync(path.join(root,'patient-portal.js'),'utf8');

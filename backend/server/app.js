@@ -40,8 +40,8 @@ function createApp({ databaseReady = require('./db').isDatabaseConnected } = {})
     response.end(JSON.stringify({ error: 'Not found' }));
   };
   handler.listen = (port, host, callback) => {
-    if (typeof host === 'function') return http.createServer(handler).listen(port, '127.0.0.1', host);
-    return http.createServer(handler).listen(port, host || '127.0.0.1', callback);
+    if (typeof host === 'function') return http.createServer(handler).listen(port, '0.0.0.0', host);
+    return http.createServer(handler).listen(port, host || '0.0.0.0', callback);
   };
   return handler;
 }
